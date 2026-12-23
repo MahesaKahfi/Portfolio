@@ -2,7 +2,7 @@
 const experience = [
   {
     company: 'PT Ghanem Solusindo Teknologi',
-    period: 'Oct 2026 – Feb 2027',
+    period: 'Aug 2026 – Feb 2027',
     role: 'Junior Developer Intern',
   },
 ]
