@@ -2,6 +2,8 @@
 import navbar from './components/navbar.vue'
 import homeSection from './components/homeSection.vue'
 import projectsSection from './components/projectsSection.vue'
+import aboutSection from './components/aboutSection.vue'
+import contactSection from './components/contactSection.vue'
 
 const specialties = ['Vue', 'React', 'Laravel', 'JavaScript', 'Node.js', 'Tailwind CSS']
 </script>
@@ -11,14 +13,8 @@ const specialties = ['Vue', 'React', 'Laravel', 'JavaScript', 'Node.js', 'Tailwi
   <main>
     <homeSection />
     <projectsSection />
- 
-    <section id="about" class="min-h-[50vh] flex items-center justify-center text-ink/40 border-t border-muted/10">
-      About section — coming next
-    </section>
- 
-    <section id="contact" class="min-h-[50vh] flex items-center justify-center text-ink/40 border-t border-muted/10">
-      Contact section — coming next
-    </section> 
+    <aboutSection />
+    <contactSection />
   </main>
 </template>
 

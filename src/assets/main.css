@@ -1,11 +1,11 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
 @theme {
-  --color-primary: #A63D2F;
-  --color-ink: #201A17;
-  --color-paper: #F7F1E8;
-  --color-muted: #8B7E74;
-  --color-accent: #3C6E62;
+  --color-primary: #a63d2f;
+  --color-ink: #201a17;
+  --color-paper: #f7f1e8;
+  --color-muted: #8b7e74;
+  --color-accent: #3c6e62;
 }
 
 html {
@@ -13,5 +13,5 @@ html {
 }
 
 section {
-  scroll-margin-top: 4.5rem; 
+  scroll-margin-top: 4.5rem;
 }

@@ -3,14 +3,16 @@ const links = [
   { label: 'Home', href: '#home' },
   { label: 'Projects', href: '#projects' },
   { label: 'About', href: '#about' },
-  { label: 'Contact', href: '#contact' }
+  { label: 'Contact', href: '#contact' },
 ]
 </script>
 
 <template>
-  <header class="sticky top-0 z-10 flex items-center justify-between px-6 py-4 bg-paper/90 backdrop-blur border-b border-muted/20">
+  <header
+    class="sticky top-0 z-10 flex items-center justify-between px-6 py-4 bg-paper/90 backdrop-blur border-b border-muted/20"
+  >
     <a href="#" class="text-lg font-bold">Mahesa Kahfi</a>
-    
+
     <nav class="hidden sm:flex gap-6">
       <a
         v-for="link in links"
@@ -30,7 +32,5 @@ const links = [
     >
       My Resume
     </a>
-
-    
   </header>
 </template>

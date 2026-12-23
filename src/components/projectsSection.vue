@@ -13,9 +13,9 @@ const projects = ref([
     links: [
       {
         label: 'GitHub',
-        url: 'https://github.com/MahesaKahfi/Portfolio'
-      }
-    ]
+        url: 'https://github.com/MahesaKahfi/Portfolio',
+      },
+    ],
   },
   {
     id: 2,
@@ -26,26 +26,27 @@ const projects = ref([
     links: [
       {
         label: 'GitHub',
-        url: 'https://github.com/MahesaKahfi/B-Clean'
-      }
-    ]
+        url: 'https://github.com/MahesaKahfi/B-Clean',
+      },
+    ],
   },
   {
     id: 3,
     title: 'Anim8',
-    description: 'A Web app for anime watchers to view current anime and like their favorite anime built with Vue and Jikan API',
+    description:
+      'A Web app for anime watchers to view current anime and like their favorite anime built with Vue and Jikan API',
     tags: ['Vue', 'Node.js', 'API'],
     featured: true,
     links: [
       {
         label: 'Client',
-        url: 'https://github.com/MahesaKahfi/p2-iproject-client'
+        url: 'https://github.com/MahesaKahfi/p2-iproject-client',
       },
       {
         label: 'Server',
-        url: 'https://github.com/MahesaKahfi/p2-iproject-server'
-      }
-    ]
+        url: 'https://github.com/MahesaKahfi/p2-iproject-server',
+      },
+    ],
   },
   {
     id: 4,
@@ -56,9 +57,9 @@ const projects = ref([
     links: [
       {
         label: 'GitHub',
-        url: ''
-      }
-    ]
+        url: '',
+      },
+    ],
   },
   {
     id: 5,
@@ -69,9 +70,9 @@ const projects = ref([
     links: [
       {
         label: 'GitHub',
-        url: ''
-      }
-    ]
+        url: '',
+      },
+    ],
   },
   {
     id: 6,
@@ -82,10 +83,10 @@ const projects = ref([
     links: [
       {
         label: 'GitHub',
-        url: ''
-      }
-    ]
-  }
+        url: '',
+      },
+    ],
+  },
 ])
 </script>
 
