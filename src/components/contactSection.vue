@@ -38,7 +38,7 @@ const contacts = [
 </script>
 
 <template>
-  <section id="contact" class="px-6 py-20 max-w-5xl mx-auto border-t border-muted/10">
+  <section id="contact" class="px-6 py-20 max-w-5xl mx-auto">
     <h2 class="text-2xl font-semibold text-ink mb-3">Contact</h2>
 
     <p class="max-w-lg text-sm leading-relaxed text-ink/70 mb-8">

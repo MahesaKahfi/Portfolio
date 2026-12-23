@@ -54,7 +54,7 @@ const interests = [
 </script>
 
 <template>
-  <section id="about" class="px-6 py-20 max-w-5xl mx-auto border-t border-muted/10">
+  <section id="about" class="px-6 py-20 max-w-5xl mx-auto">
     <h2 class="text-2xl font-semibold text-ink mb-8">About</h2>
 
     <div class="grid gap-8 lg:grid-cols-5">
